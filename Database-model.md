@@ -1,0 +1,1 @@
+You can find the database model created under the link: https://dbdiagram.io/d/5d88e6a1ff5115114db48a35
